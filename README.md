@@ -7,5 +7,6 @@ RNA-Seq analysis pipeline for Breast Cancer data downloaded from NCBI SRA.
 4. fastq-dump --split-files /path/ (where .sra file is present)
 5. Reference genome download
 6. RnaSeq analysis step to be performed but i am using Nextflow and docker for faster analysis.
+7. Machine Learning modeling by combining Meta data from Kaggle with your RNASeq output.
 
 Draft will change it once everything its done.
